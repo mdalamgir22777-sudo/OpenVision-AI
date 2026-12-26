@@ -1,0 +1,89 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OpenVision AI</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #10111c;
+  color: white;
+  text-align: center;
+}
+header {
+  padding: 25px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #8b7cff;
+}
+main {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+}
+textarea {
+  width: 90%;
+  height: 120px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #202133;
+  color: white;
+  font-size: 16px;
+}
+button {
+  margin-top: 20px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 10px;
+  background: #7865ff;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+}
+#result {
+  margin-top: 25px;
+  color: #b9b5ff;
+}
+</style>
+</head>
+
+<body>
+
+<header>🚀 OpenVision AI</header>
+
+<main>
+<h1>Create Anything With AI</h1>
+
+<p>Turn your imagination into creative content.</p>
+
+<textarea id="prompt"
+placeholder="Describe your video, cartoon, story or image..."></textarea>
+
+<br>
+
+<button onclick="generate()">Generate Creative Idea</button>
+
+<div id="result"></div>
+</main>
+
+<script>
+function generate() {
+  const prompt = document.getElementById("prompt").value;
+  const result = document.getElementById("result");
+
+  if (!prompt.trim()) {
+    result.innerText = "Please enter a creative prompt!";
+    return;
+  }
+
+  result.innerText =
+    "Your creative idea is ready to be processed: " + prompt;
+}
+</script>
+
+</body>
+</html>
